@@ -67,4 +67,4 @@ volumes:
 # Custom network for service communication
 networks:
   mern-network:
-    driver: bridge
+    driver: bridge// change 10
